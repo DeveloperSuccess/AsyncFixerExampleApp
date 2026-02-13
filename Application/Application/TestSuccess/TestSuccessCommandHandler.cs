@@ -1,5 +1,6 @@
 using Infrastructure;
 using MediatR;
+using Microsoft.EntityFrameworkCore;
 
 namespace Application.Test
 {
