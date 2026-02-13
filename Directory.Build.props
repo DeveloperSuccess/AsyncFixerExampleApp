@@ -1,0 +1,13 @@
+<Project>
+ <PropertyGroup>
+   <LangVersion>preview</LangVersion>
+ </PropertyGroup>
+
+	<PropertyGroup Condition="'$(Configuration)'=='Debug'">
+		<WarningsAsErrors>
+      AsyncFixer01;AsyncFixer02;AsyncFixer03;AsyncFixer04;AsyncFixer05;
+      VSTHRD114;VSTHRD103;VSTHRD002
+    </WarningsAsErrors>
+    <NoWarn>VSTHRD003;VSTHRD200</NoWarn>
+	</PropertyGroup>
+</Project>
